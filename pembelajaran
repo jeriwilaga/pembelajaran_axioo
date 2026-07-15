@@ -1,0 +1,32 @@
+Perhatikan bagian ini:
+document.getElementById('myImage').src='pic_bulbon.gif'
+
+Berikut adalah penjelasan bagian-bagian kodenya:
+
+document:
+Objek global yang merepresentasikan seluruh halaman web (dokumen HTML) yang sedang dibuka di browser. Melalui objek inilah JavaScript bisa mengakses elemen-elemen di dalamnya.
+
+.getElementById('myImage'):
+Ini adalah metode (perintah) untuk mencari elemen spesifik di dalam dokumen HTML berdasarkan id yang diberikan. Dalam kasus ini, dia mencari elemen yang memiliki id="myImage", yaitu tag <img>.
+
+.src:
+Setelah mendapatkan elemen gambar (<img>) tersebut, kita mengakses properti .src. Dalam HTML, src adalah atribut yang menentukan sumber gambar. Di JavaScript, kita bisa mengubah isi atribut ini secara langsung.
+
+= 'pic_bulbon.gif':
+Tanda sama dengan (=) adalah operator penugasan (assignment). Kita memberikan nilai baru ke dalam atribut src. Dengan mengubah nilai src, browser akan otomatis mengganti gambar yang ditampilkan di layar sesuai dengan nama file baru yang diberikan.
+
+Mengapa ini terjadi?
+onclick: Ini adalah event (kejadian). JavaScript menunggu pengguna melakukan aksi "klik" pada elemen tombol tersebut.
+
+Reaksi: Begitu tombol diklik, browser mengeksekusi kode di dalam kutip ("...") yang mengubah properti src gambar. Inilah yang membuat halaman web terasa "interaktif" atau dinamis tanpa perlu memuat ulang halaman (refresh).
+
+Ringkasan Alur:
+Browser membaca tag <img> dengan id="myImage".
+
+Pengguna menekan tombol.
+
+JavaScript diperintah untuk mencari elemen dengan ID tersebut.
+
+JavaScript mengubah atribut src pada elemen tersebut menjadi nama file gambar yang baru.
+
+Browser langsung merender ulang gambar berdasarkan nilai src yang baru saja diperbarui.
